@@ -15,8 +15,14 @@ References:
 
 # Neuromorphic control
 ## Basic:
-
-## Advanced:
+### Continuous CartPole
+1. First, make our cartpole a bit more complex. 
+Create custom CartPole environment such that the control action is not binary Left/Right decision, but the continuous thrust. You may just copy cartpole.py into your working folder, rename and modify it. See function `step`, line 107 in the source code:
+https://github.com/openai/gym/blob/master/gym/envs/classic_control/cartpole.py
+2. Then create neurocontroller that provides continuous control. The control may be encoded by the firing frequency
+3. Tune the parameter of the controller such that it can balance the pole
+4. Now the goal is not only balance the pole, but also push the cart at the setpoint x and then balance. Modify your controller such that it receives the setpoint and steers the car there.
+### Bipedal walking
 
 
 # Learning
